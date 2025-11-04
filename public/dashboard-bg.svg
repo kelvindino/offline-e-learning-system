@@ -1,0 +1,35 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f9fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e9ecef;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="url(#bgGradient)"/>
+  
+  <!-- Geometric shapes with subtle opacity -->
+  <circle cx="1600" cy="200" r="120" fill="#dee2e6" opacity="0.3"/>
+  <circle cx="1650" cy="150" r="80" fill="#ced4da" opacity="0.2"/>
+  
+  <polygon points="1500,400 1600,350 1650,450 1550,500" fill="#adb5bd" opacity="0.15"/>
+  <polygon points="1520,420 1580,380 1620,440 1560,480" fill="#6c757d" opacity="0.1"/>
+  
+  <circle cx="1700" cy="600" r="100" fill="#dee2e6" opacity="0.25"/>
+  <circle cx="1750" cy="550" r="60" fill="#ced4da" opacity="0.2"/>
+  
+  <rect x="1450" y="750" width="150" height="150" rx="20" fill="#adb5bd" opacity="0.15"/>
+  <rect x="1470" y="770" width="110" height="110" rx="15" fill="#6c757d" opacity="0.1"/>
+  
+  <circle cx="1600" cy="950" r="90" fill="#dee2e6" opacity="0.2"/>
+  
+  <!-- Additional decorative elements -->
+  <path d="M1400,300 Q1450,250 1500,300 T1600,300" stroke="#ced4da" stroke-width="3" fill="none" opacity="0.2"/>
+  <path d="M1350,650 Q1400,600 1450,650 T1550,650" stroke="#adb5bd" stroke-width="2" fill="none" opacity="0.15"/>
+  
+  <!-- Small accent circles -->
+  <circle cx="1380" cy="180" r="25" fill="#6c757d" opacity="0.1"/>
+  <circle cx="1420" cy="520" r="30" fill="#dee2e6" opacity="0.2"/>
+  <circle cx="1320" cy="800" r="20" fill="#ced4da" opacity="0.15"/>
+</svg>

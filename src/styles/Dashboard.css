@@ -1,0 +1,44 @@
+/* Dashboard page styles
+   This file exists to satisfy imports from Dashboard.js.
+   It reuses core styles from App.css and can host page-specific overrides. */
+
+@import './App.css';
+
+/* Page-specific tweaks (safe defaults) */
+.section-container {
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #2b5876;
+  margin-bottom: 1rem;
+}
+
+.recommended-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  background: linear-gradient(135deg, #eef2ff 0%, #e9ecef 100%);
+}
+
+.course-thumb-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4e4376;
+  color: white;
+  font-weight: 700;
+  font-size: 1.2rem;
+}

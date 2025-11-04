@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f5f7fa;
+}
+
+a {
+  color: #4285f4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Modern Base and Buttons */
+html, body {
+  background-color: #f6f7fb;
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 8px 14px rgba(37,99,235,0.25);
+}
+.btn-primary:hover { background-color: #1e40af; }
+.btn-primary:active { transform: translateY(1px); box-shadow: 0 6px 12px rgba(37,99,235,0.2); }
+
+.btn-secondary {
+  background-color: #eef2ff;
+  color: #1f2937;
+  border-color: #e5e7eb;
+}
+.btn-secondary:hover { background-color: #e0e7ff; }
+
+.btn-danger {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+.btn-danger:hover { background-color: #dc2626; }
+
+.btn-ghost {
+  background-color: transparent;
+  color: #1f2937;
+}
+.btn-ghost:hover { background-color: #f3f4f6; }
+
+/* Inputs */
+input, select, textarea {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  outline: none;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+input:focus, select:focus, textarea:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
+
+/* Utility */
+.visually-hidden { position: absolute !important; height: 1px; width: 1px; overflow: hidden; clip: rect(1px,1px,1px,1px); white-space: nowrap; }
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #3367d6;
+}
+
+.btn-secondary {
+  background-color: #f1f3f4;
+  color: #3c4043;
+}
+
+.btn-secondary:hover {
+  background-color: #e8eaed;
+}
+
+.btn-danger {
+  background-color: #ea4335;
+}
+
+.btn-danger:hover {
+  background-color: #d33828;
+}
+
+/* PDF button accent */
+.btn-pdf {
+  background-color: #4285f4;
+  color: #ffffff;
+}
+
+.btn-pdf:hover {
+  background-color: #2a72d8;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.loading::after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #4285f4;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Accent overrides using CSS variables */
+a { color: var(--primary); }
+
+.btn-primary { background-color: var(--primary); color: #ffffff; box-shadow: 0 8px 14px rgba(42,115,204,0.25); }
+.btn-primary:hover { background-color: var(--primary-hover); }
+.btn-primary:active { transform: translateY(1px); box-shadow: 0 6px 12px rgba(42,115,204,0.2); }
+
+/* Optional purple theme toggle */
+body.theme-purple { --primary: var(--brand-purple); --primary-hover: var(--brand-purple-hover); }

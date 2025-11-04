@@ -1,0 +1,155 @@
+/* ================================
+   Generate Course Page - Modern Styles (Fixed for Mobile)
+   ================================ */
+
+.generate-page {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+/* Form wrapper */
+.generate-form {
+  position: relative;
+}
+
+/* Loading overlay */
+.loading-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  z-index: 10;
+}
+
+/* ================================
+   Typography & Headings
+   ================================ */
+.generated-header {
+  margin-bottom: 1rem;
+}
+
+.generated-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2b5876; /* soft blue */
+}
+
+.generated-subtitle {
+  color: #6b7280; /* neutral gray */
+  font-size: 0.95rem;
+}
+
+/* ================================
+   Meta Layout & Description
+   ================================ */
+.generated-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.generated-description {
+  color: #374151;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* ================================
+   Action Buttons / Controls
+   ================================ */
+.generated-actions {
+  display: flex;
+  flex-wrap: wrap; /* ✅ allows buttons to wrap on small screens */
+  gap: 0.75rem;
+}
+
+/* ================================
+   Responsive Adjustments
+   ================================ */
+@media (max-width: 720px) {
+  .generate-page {
+    padding: 0.75rem;
+  }
+  .generated-meta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .generate-page {
+    padding: 0.5rem;
+  }
+  .generated-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* ================================
+   Modern Containers & Cards
+   ================================ */
+.generate-container,
+.form-container {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+  width: 100%; /* ✅ ensure full width on small screens */
+  box-sizing: border-box;
+}
+
+.generate-title,
+.form-section-title {
+  color: #111827;
+}
+
+.generate-subtitle {
+  color: #6b7280;
+}
+
+.generate-actions .btn {
+  border-radius: 10px;
+}
+
+.generate-result-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.generate-result-card .card-header {
+  background: #fafafa;
+}
+
+/* ================================
+   Spacing & Global Resets
+   ================================ */
+.generate-grid {
+  gap: 1.25rem;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+/* ✅ Ensure inputs and images scale properly */
+input,
+select,
+textarea,
+button,
+img {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scroll on mobile */
+body {
+  overflow-x: hidden;
+}

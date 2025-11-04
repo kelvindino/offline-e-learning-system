@@ -1,0 +1,40 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="darkGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1b24"/>
+      <stop offset="100%" stop-color="#121e27"/>
+    </linearGradient>
+    <filter id="softBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+  </defs>
+  
+  <!-- Dark base -->
+  <rect width="1920" height="1080" fill="url(#darkGrad)"/>
+  
+  <!-- Layered corner shapes (bottom-left) -->
+  <g opacity="0.55" filter="url(#softBlur)">
+    <rect x="-80" y="700" width="700" height="700" fill="none" stroke="#1c2a33" stroke-width="120" rx="40"/>
+    <rect x="-50" y="730" width="640" height="640" fill="none" stroke="#16252d" stroke-width="90" rx="36"/>
+    <rect x="-20" y="760" width="580" height="580" fill="none" stroke="#0f2028" stroke-width="70" rx="32"/>
+  </g>
+  
+  <!-- Layered corner shapes (top-right) -->
+  <g opacity="0.55" filter="url(#softBlur)">
+    <rect x="1300" y="-120" width="700" height="700" fill="none" stroke="#1c2a33" stroke-width="120" rx="40"/>
+    <rect x="1330" y="-90" width="640" height="640" fill="none" stroke="#16252d" stroke-width="90" rx="36"/>
+    <rect x="1360" y="-60" width="580" height="580" fill="none" stroke="#0f2028" stroke-width="70" rx="32"/>
+  </g>
+  
+  <!-- Subtle grain/noise dots for texture -->
+  <g opacity="0.12">
+    <circle cx="300" cy="200" r="2" fill="#20313b"/>
+    <circle cx="500" cy="150" r="2" fill="#20313b"/>
+    <circle cx="900" cy="300" r="2" fill="#20313b"/>
+    <circle cx="1400" cy="420" r="2" fill="#20313b"/>
+    <circle cx="1100" cy="700" r="2" fill="#20313b"/>
+    <circle cx="700" cy="520" r="2" fill="#20313b"/>
+    <circle cx="1600" cy="860" r="2" fill="#20313b"/>
+    <circle cx="250" cy="930" r="2" fill="#20313b"/>
+  </g>
+</svg>
